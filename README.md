@@ -6,7 +6,7 @@ An Excel valuation of Caledonia Mining Corporation Plc (NYSE American: CMCL), bu
 
 **Author:** Marlvin James Mukarati, BSc (Hons) Operations Research and Statistics, NUST
 **Date:** 27 November 2026
-**Status:** Student research project. Not investment advice.
+**Status:** Research project. Not investment advice.
 
 ---
 
